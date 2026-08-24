@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI//Calendar Event//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:free-masterclass-architects-interior-designers-20260825@calendar
+DTSTAMP:20260824T073537Z
+DTSTART:20260825T143000Z
+DTEND:20260825T160000Z
+SUMMARY:FREE Live Masterclass for Architects & Interior Designers
+DESCRIPTION:Zoom Registration: https://us06web.zoom.us/meeting/register/iy4VabZLQo6aVsdtdxVvcg
+LOCATION:https://us06web.zoom.us/meeting/register/iy4VabZLQo6aVsdtdxVvcg
+URL:https://us06web.zoom.us/meeting/register/iy4VabZLQo6aVsdtdxVvcg
+END:VEVENT
+END:VCALENDAR
